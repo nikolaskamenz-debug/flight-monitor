@@ -1,5 +1,5 @@
 {
-  "erzeugt_am": "2026-11-28T07:52:53",
+  "erzeugt_am": "2026-11-28T16:55:06",
   "angebote": [
     {
       "abflughafen": "FRA",
@@ -19,6 +19,25 @@
       "aufenthalt_tage": 7,
       "preis_gesamt": 6470.58,
       "stand": "2026-11-26"
+    },
+    {
+      "abflughafen": "FRA",
+      "hinflug_datum": "2026-12-16",
+      "rueckflug_datum": "2026-12-21",
+      "preis_pro_person": 3766.59,
+      "kabine_langstrecke": "BUSINESS",
+      "umsteige_hin": 1,
+      "umsteige_rueck": 0,
+      "fluege_hin": "LX3611 FRA-ZRH, LX0138 ZRH-HKG",
+      "fluege_rueck": "LH0797 HKG-FRA",
+      "buchungslink": "",
+      "quelle": "duffel",
+      "kabine_gesucht": "BUSINESS",
+      "ziel": "HKG",
+      "via": "ZRH",
+      "aufenthalt_tage": 5,
+      "preis_gesamt": 7533.18,
+      "stand": "2026-11-28"
     }
   ]
 }
