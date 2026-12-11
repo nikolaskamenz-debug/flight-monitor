@@ -1,25 +1,6 @@
 {
-  "erzeugt_am": "2026-12-10T10:26:54",
+  "erzeugt_am": "2026-12-11T05:54:28",
   "angebote": [
-    {
-      "abflughafen": "FRA",
-      "hinflug_datum": "2026-12-15",
-      "rueckflug_datum": "2026-12-22",
-      "preis_pro_person": 3235.29,
-      "kabine_langstrecke": "BUSINESS",
-      "umsteige_hin": 0,
-      "umsteige_rueck": 1,
-      "fluege_hin": "LH0796 FRA-HKG",
-      "fluege_rueck": "LX0139 HKG-ZRH, LX3612 ZRH-FRA",
-      "buchungslink": "",
-      "quelle": "duffel",
-      "kabine_gesucht": "BUSINESS",
-      "ziel": "HKG",
-      "via": "Direkt",
-      "aufenthalt_tage": 7,
-      "preis_gesamt": 6470.58,
-      "stand": "2026-11-26"
-    },
     {
       "abflughafen": "FRA",
       "hinflug_datum": "2026-12-16",
