@@ -1,43 +1,24 @@
 {
-  "erzeugt_am": "2026-12-15T11:28:56",
+  "erzeugt_am": "2026-12-16T05:58:07",
   "angebote": [
     {
       "abflughafen": "FRA",
-      "hinflug_datum": "2026-12-15",
-      "rueckflug_datum": "2026-12-20",
-      "preis_pro_person": 4604.13,
-      "kabine_langstrecke": "BUSINESS",
-      "umsteige_hin": 0,
-      "umsteige_rueck": 1,
-      "fluege_hin": "LH0796 FRA-HKG",
-      "fluege_rueck": "LX0139 HKG-ZRH, LX3612 ZRH-FRA",
-      "buchungslink": "",
-      "quelle": "duffel",
-      "kabine_gesucht": "BUSINESS",
-      "ziel": "HKG",
-      "via": "Direkt",
-      "aufenthalt_tage": 5,
-      "preis_gesamt": 9208.26,
-      "stand": "2026-12-13"
-    },
-    {
-      "abflughafen": "FRA",
-      "hinflug_datum": "2026-12-15",
-      "rueckflug_datum": "2026-12-21",
-      "preis_pro_person": 5310.27,
+      "hinflug_datum": "2026-12-17",
+      "rueckflug_datum": "2026-12-22",
+      "preis_pro_person": 4780.0,
       "kabine_langstrecke": "BUSINESS",
       "umsteige_hin": 1,
       "umsteige_rueck": 0,
-      "fluege_hin": "LX3603 FRA-ZRH, LX9514 ZRH-HKG",
-      "fluege_rueck": "LH0797 HKG-FRA",
-      "buchungslink": "",
-      "quelle": "duffel",
+      "fluege_hin": "LH 1196 FRA-ZRH, LX 138 ZRH-HKG",
+      "fluege_rueck": "Rückflug: siehe Google-Flights-Link",
+      "buchungslink": "https://www.google.com/travel/flights?hl=de&gl=us&curr=EUR&tfs=CBwQAhomEgoyMDI2LTEyLTE3MgJMSDICTFhqBwgBEgNGUkFyBwgBEgNIS0caJhIKMjAyNi0xMi0yMjICTEgyAkxYagcIARIDSEtHcgcIARIDRlJBQAFAAUgDcAGYAQE&tfu=EgIIAQ",
+      "quelle": "serpapi",
       "kabine_gesucht": "BUSINESS",
       "ziel": "HKG",
       "via": "ZRH",
-      "aufenthalt_tage": 6,
-      "preis_gesamt": 10620.54,
-      "stand": "2026-12-13"
+      "aufenthalt_tage": 5,
+      "preis_gesamt": 9560.0,
+      "stand": "2026-12-16"
     }
   ]
 }
