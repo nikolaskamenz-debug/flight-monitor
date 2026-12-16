@@ -1,5 +1,5 @@
 {
-  "erzeugt_am": "2026-12-16T05:58:07",
+  "erzeugt_am": "2026-12-16T17:16:16",
   "angebote": [
     {
       "abflughafen": "FRA",
@@ -18,6 +18,25 @@
       "via": "ZRH",
       "aufenthalt_tage": 5,
       "preis_gesamt": 9560.0,
+      "stand": "2026-12-16"
+    },
+    {
+      "abflughafen": "FRA",
+      "hinflug_datum": "2026-12-17",
+      "rueckflug_datum": "2026-12-22",
+      "preis_pro_person": 7654.0,
+      "kabine_langstrecke": "BUSINESS",
+      "umsteige_hin": 0,
+      "umsteige_rueck": 0,
+      "fluege_hin": "LH 796 FRA-HKG",
+      "fluege_rueck": "Rückflug: siehe Google-Flights-Link",
+      "buchungslink": "https://www.google.com/travel/flights?hl=de&gl=us&curr=EUR&tfs=CBwQAhomEgoyMDI2LTEyLTE3MgJMSDICTFhqBwgBEgNGUkFyBwgBEgNIS0caJhIKMjAyNi0xMi0yMjICTEgyAkxYagcIARIDSEtHcgcIARIDRlJBQAFAAUgDcAGYAQE&tfu=EgIIAQ",
+      "quelle": "serpapi",
+      "kabine_gesucht": "BUSINESS",
+      "ziel": "HKG",
+      "via": "Direkt",
+      "aufenthalt_tage": 5,
+      "preis_gesamt": 15308.0,
       "stand": "2026-12-16"
     }
   ]
